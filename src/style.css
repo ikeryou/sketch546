@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.js-svh {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 100svh;
+  pointer-events: none;
+}
+
+.js-lvh {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: max(100dvh, 100lvh);
+  pointer-events: none;
+}
+
+body {
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+html, body {
+  background-color: #FFF;
+}
+
+.l-text {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+
+  text-shadow: 0 0 20px #000;
+
+  /* mix-blend-mode: difference; */
+  /* mix-blend-mode: multiply; */
+}
+
+.item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0% 0%;
+}
+
+.item-txt {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 50% 50%;
+  
+}
+
+
+
+
+
+.js-tgSVG {
+  position: fixed;
+  top: 0;
+  left: -9999px;
+  z-index: 9999;
+}
+
+.s-gpu {
+  will-change: transform;
+}
+
+
+.l-height {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 300vh;
+}
+
+.l-debug {
+  position: fixed;
+  top: 100px;
+  left: 0;
+  background-color: #000;
+  color: #FFF;
+  font-size: 12px;
+  display: none;
+}
+.l-info {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  color: #fff;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  z-index: 9999;
+}
+
+.l-info h1 {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  background-color: #000;
+}
+.l-info-links {
+  font-size: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+.l-info a {
+  color: inherit;
+  background-color: #0000FF;
+  text-decoration: none;
+}
+.l-info a:hover {
+  background-color:transparent;
+}
+.l-info .note {
+  font-size: 18px;
+  color: #fff;
+  margin-top: 1.5em;
+}
+
+
+@media screen and (max-width:768px) {
+  .l-text {
+    font-size: 20vw;
+  }
+}
